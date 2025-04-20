@@ -1,5 +1,3 @@
-# Basic Overview and How To Use TXR Save Editor
-
 ## Loading save file
 
 **Before editing save file always make sure to have your own copy of backup.**  
@@ -56,4 +54,4 @@ clicking on Save or Save As...
 
 ### Vehicle Swapping
 
-For list of valid Chassis codes/Vehicle IDs check this page
+[For list of valid Chassis codes/Vehicle IDs check this page](https://github.com/rafliard23/txr-use-py/wiki/List-of-Vehicle-Chassis-Codes-Drivable-Car-Internal-Name)
