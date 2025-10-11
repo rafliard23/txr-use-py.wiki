@@ -2,7 +2,7 @@ Valid Aura IDs
 
 ## Haze
 <details>
-<summary>Click to Display GIF</summary>
+<summary>Click to diplay example and Aura IDs</summary>
 
 | Aura ID               |
 | ---                   |
@@ -20,7 +20,7 @@ Valid Aura IDs
 
 ## Lightning
 <details>
-<summary>Click to Display GIF</summary>
+<summary>Click to diplay example and Aura IDs</summary>
 
 | Aura ID               |
 | ---                   |
@@ -35,7 +35,7 @@ Valid Aura IDs
 
 ## Thunderbolt
 <details>
-<summary>Click to Display GIF</summary>
+<summary>Click to diplay example and Aura IDs</summary>
 
 | Aura ID                         |
 | ---                             |
@@ -48,7 +48,7 @@ Valid Aura IDs
 
 ## Stardust
 <details>
-<summary>Click to Display GIF</summary>
+<summary>Click to diplay example and Aura IDs</summary>
 
 | Aura ID                        |
 | ---                            |
@@ -64,7 +64,7 @@ Valid Aura IDs
   
 ## Shooting Star
 <details>
-<summary>Click to Display GIF</summary>
+<summary>Click to diplay example and Aura IDs</summary>
 
 | Aura ID                      |
 | ---                          |
@@ -81,7 +81,7 @@ Valid Aura IDs
 
 ## Digital Code
 <details>
-<summary>Click to Display GIF</summary>
+<summary>Click to diplay example and Aura IDs</summary>
 
 | Aura ID                  |
 | ---                      |
@@ -100,9 +100,49 @@ Valid Aura IDs
 | DigitalCode_Yellow/Cyan  |
 </details>
 
+
+## CyberPhase - Flare
+<details>
+<summary>Click to diplay example and Aura IDs</summary>
+
+| Aura ID                  |
+| ---                      |
+| CyberPhase_Crimson/Fire  |
+| CyberPhase_Emerald/Fire  |
+| CyberPhase_Purple/Fire   |
+| CyberPhase_Yellow/Fire   |
+| CyberPhase_Rainbow/Fire  |
+</details>
+
+## CyberPhase - Frost
+<details>
+<summary>Click to diplay example and Aura IDs</summary>
+
+| Aura ID                 |
+| ---                     |
+| CyberPhase_Purple/Ice   |
+| CyberPhase_Yellow/Ice   |
+| CyberPhase_IceBlue/Ice  |
+| CyberPhase_Emerald/Ice  |
+| CyberPhase_Rainbow/Ice  |
+</details>
+
+## CyberPhase - Smoke
+<details>
+<summary>Click to diplay example and Aura IDs</summary>
+
+| Aura ID                  |
+| ---                      |
+| CyberPhase_Emerald/Smoke |
+| CyberPhase_Gold/Smoke    |
+| CyberPhase_Purple/Smoke  |
+| CyberPhase_Yellow/Smoke  |
+| CyberPhase_Rainbow/Smoke |
+</details>
+
 ## Malice
 <details>
-<summary>Click to Display GIF</summary>
+<summary>Click to diplay example and Aura IDs</summary>
 
 | Aura ID          |
 | ---              |
@@ -115,7 +155,7 @@ Valid Aura IDs
 
 ## Dark Pulse
 <details>
-<summary>Click to Display GIF</summary>
+<summary>Click to diplay example and Aura IDs</summary>
 
 | Aura ID             |
 | ---                 |
@@ -129,7 +169,7 @@ Valid Aura IDs
 
 ## Dark Pulse
 <details>
-<summary>Click to Display GIF</summary>
+<summary>Click to diplay example and Aura IDs</summary>
 
 | Aura ID             |
 | ---                 |
@@ -143,7 +183,7 @@ Valid Aura IDs
 
 ## Wave Drive
 <details>
-<summary>Click to Display GIF</summary>
+<summary>Click to diplay example and Aura IDs</summary>
 
 | Aura ID                  |
 | ---                      |
@@ -165,7 +205,7 @@ Valid Aura IDs
 
 ## Swaying Light
 <details>
-<summary>Click to Display GIF</summary>
+<summary>Click to diplay example and Aura IDs</summary>
 
 | Aura ID                  |
 | ---                      |
@@ -178,7 +218,7 @@ Valid Aura IDs
 
 ## Drizzling Light
 <details>
-<summary>Click to Display GIF</summary>
+<summary>Click to diplay example and Aura IDs</summary>
 
 | Aura ID              |
 | ---                  |
