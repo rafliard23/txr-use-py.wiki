@@ -228,3 +228,13 @@ Valid Aura IDs
 | DrizzleLight_Purple  |
 | DrizzleLight_Silver  |
 </details>
+
+## Other
+<details>
+<summary>Click to diplay example and Aura IDs</summary>
+
+| Aura ID              |
+| ---                  |
+| Cybertame            |
+| Smoke Attack         |
+</details>
